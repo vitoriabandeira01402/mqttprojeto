@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+firmware = "mqtt_esp32.ino"
+elf = ""
+
+# Bibliotecas necessárias
+[[wokwi.dependencies]]
+name = "PubSubClient"
+version = "2.8"
